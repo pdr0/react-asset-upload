@@ -11,8 +11,12 @@
     "postpublish": " git push && git push --tags",
     "test": "echo \"Error: no test specified\""
   },
-  "dependencies": {
-    "react": "16.4.2"
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "devDependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
   },
   "repository": {
     "type": "git",
