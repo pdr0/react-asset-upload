@@ -15,6 +15,8 @@ React component to upload documents
 
 `npm i react-asset-upload`
 
+Requires React 16.8 or later (peer dependency).
+
 `import FileUpload from 'react-asset-upload';`
 
 `
